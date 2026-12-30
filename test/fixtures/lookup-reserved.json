@@ -1,0 +1,8 @@
+{
+  "path": "/ip/10.0.0.1",
+  "status": 404,
+  "body": {
+    "success": false,
+    "message": "Reserved range/Invalid IP address"
+  }
+}

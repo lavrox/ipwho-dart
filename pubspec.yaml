@@ -1,0 +1,25 @@
+name: ipwho
+description: >-
+  Dart client for the IPWho.org IP geolocation API: country, city, timezone,
+  currency and network data for an IPv4 or IPv6 address. Built by Lavrox.
+version: 0.1.0
+homepage: https://www.ipwho.org
+repository: https://github.com/lavrox/ipwho-dart
+issue_tracker: https://github.com/lavrox/ipwho-dart/issues
+documentation: https://www.ipwho.org/docs/reference/single-ip-specific
+topics:
+  - ip-geolocation
+  - ip-lookup
+  - geolocation
+  - ipwho
+  - lavrox
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+  http: ^1.2.2
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0

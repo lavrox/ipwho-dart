@@ -1,0 +1,33 @@
+{
+  "path": "/ip/8.8.8.8?get=geoLocation%2Cconnection",
+  "status": 200,
+  "body": {
+    "success": true,
+    "data": {
+      "connection": {
+        "asn_number": 15169,
+        "asn_org": "Google LLC",
+        "connection_type": "Corporate",
+        "domain": null,
+        "isp": "Google",
+        "org": "Google"
+      },
+      "geoLocation": {
+        "accuracy_radius": 1000,
+        "capital": "Washington",
+        "city": null,
+        "continent": "North America",
+        "continentCode": "NA",
+        "country": "United States",
+        "countryCode": "US",
+        "dial_code": "+1",
+        "is_in_eu": false,
+        "latitude": 37.751,
+        "longitude": -97.822,
+        "postal_Code": null,
+        "region": null,
+        "regionCode": null
+      }
+    }
+  }
+}
